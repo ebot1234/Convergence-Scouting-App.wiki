@@ -1,4 +1,3 @@
-# Event Setup
 The [Admin Page](https://convergence-scouting.cloud/admin) of the scouting app contains to important fieldsets, Event Setup and Reports.
 The Event Setup fieldset contains:
 * Event Database 
