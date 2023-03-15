@@ -1,1 +1,1 @@
-test
+The [Match Scouting](https://convergence-scouting.cloud/match_scouting) webpage contains a form for posting team-specific data for during matches. This will help during alliance selection when trying to find out which team has the best match statistics. 
