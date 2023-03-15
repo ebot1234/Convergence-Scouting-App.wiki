@@ -1,1 +1,1 @@
-info
+The [Pit Scouting](https://convergence-scouting.cloud/pit_scouting) webpage contains a form for inputting useful information about teams such as drivetrain types, start positions, and even game-specific scoring devices. Just remember to input the team number or the data will be listed without a team to pair with it. 
